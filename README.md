@@ -15,6 +15,7 @@ Soy un desarrollador backend con conocimientos en Java, Python, C#, Kotlin y act
 ![Odoo](https://img.shields.io/badge/Odoo-714C8A?style=for-the-badge&logo=odoo&logoColor=white) <br>
 
 ### 📖 Aprendiendo
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
@@ -25,6 +26,9 @@ Es mi proyecto de grado superior, un juego desarrollado con Godot Engine con C# 
 
 ### [PokeSharpWeb](https://github.com/Maek0s/PokeSharpWeb)
 Es la web con la que acompaño mi proyecto de grado. [Visita la web](https://maek0s.github.io/PokeSharpWeb/)
+
+### [Text&Code (En proceso)](https://github.com/Maek0s/TextCode)
+Se trata de una aplicación web y de escritorio para mejorar tu mecanografía, utilizando frases comunes e incluso un modo para practicar fragmentos de código.
 
 ### [2DAM_DesarrolloInterfaces](https://github.com/Maek0s/2DAM_DesarrolloInterfaces)
 Repositorio utilizado para el desarrollo de interfaces en el curso de 2DAM. Contiene diversas actividades y proyectos de interfaces gráficas.
