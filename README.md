@@ -27,8 +27,11 @@ Es mi proyecto de grado superior, un juego desarrollado con Godot Engine con C# 
 ### [PokeSharpWeb](https://github.com/Maek0s/PokeSharpWeb)
 Es la web con la que acompaño mi proyecto de grado. [Visita la web](https://maek0s.github.io/PokeSharpWeb/)
 
-### [Text&Code (En proceso)](https://github.com/Maek0s/TextCode)
+### [Text&Code](https://github.com/Maek0s/TextCode)
 Se trata de una aplicación web y de escritorio para mejorar tu mecanografía, utilizando frases comunes e incluso un modo para practicar fragmentos de código.
+
+### [Amaterasu (En proceso)](https://github.com/Maek0s/Amaterasu)
+Es una aplicación multiplataforma del tiempo utilizando los datos de la API de WeatherAPI, para mostrar el clima actual y pronósticos.
 
 ### [CognitivePlay (Pendiente)]()
 Proyecto web y móvil enfocado en juegos de **estimulación cognitiva**, diseñados para ayudar a entrenar distintas capacidades del cerebro mientras el usuario se divierte.
