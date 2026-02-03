@@ -30,12 +30,6 @@ Es la web con la que acompaño mi proyecto de grado. [Visita la web](https://mae
 ### [Text&Code](https://github.com/Maek0s/TextCode)
 Se trata de una aplicación web y de escritorio para mejorar tu mecanografía, utilizando frases comunes e incluso un modo para practicar fragmentos de código.
 
-### [Amaterasu (En proceso)](https://github.com/Maek0s/Amaterasu)
-Es una aplicación multiplataforma del tiempo utilizando los datos de la API de WeatherAPI, para mostrar el clima actual y pronósticos.
-
-### [CognitivePlay (Pendiente)]()
-Proyecto web y móvil enfocado en juegos de **estimulación cognitiva**, diseñados para ayudar a entrenar distintas capacidades del cerebro mientras el usuario se divierte.
-
 ### [2DAM_DesarrolloInterfaces](https://github.com/Maek0s/2DAM_DesarrolloInterfaces)
 Repositorio utilizado para el desarrollo de interfaces en el curso de 2DAM. Contiene diversas actividades y proyectos de interfaces gráficas.
 
