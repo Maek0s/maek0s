@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240">
+<style>.c{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.c{animation:none}}</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="238" rx="16" fill="#161b22" stroke="#30363d"/>
+<rect x="40" y="48" width="56" height="5" rx="2.5" fill="url(#g)"/>
+<text x="40" y="112" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="44" font-weight="700" fill="#f0f6fc">Marcos Zahonero</text>
+<text x="40" y="150" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#9da7b3">Desarrollador backend</text>
+<text x="40" y="190" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="15" fill="#22d3ee">Kotlin · Java · C# · Python<tspan class="c"> ▍</tspan></text>
+<line x1="540" y1="40" x2="540" y2="200" stroke="#30363d"/>
+<text x="580" y="64" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#a78bfa">class</tspan><tspan fill="#9da7b3"> Marcos {</tspan></text>
+<text x="580" y="93" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#a78bfa">  val</tspan><tspan fill="#9da7b3"> rol = &quot;Backend&quot;</tspan></text>
+<text x="580" y="122" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#a78bfa">  val</tspan><tspan fill="#9da7b3"> base = &quot;Valencia, ES&quot;</tspan></text>
+<text x="580" y="151" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#a78bfa">  val</tspan><tspan fill="#9da7b3"> retos = true</tspan></text>
+<text x="580" y="180" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#a78bfa">}</tspan><tspan fill="#9da7b3"> </tspan></text>
+</svg>
