@@ -10,6 +10,6 @@
 <text x="580" y="64" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#6d28d9">class</tspan><tspan fill="#59636e"> Marcos {</tspan></text>
 <text x="580" y="93" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#6d28d9">  val</tspan><tspan fill="#59636e"> rol = &quot;Backend&quot;</tspan></text>
 <text x="580" y="122" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#6d28d9">  val</tspan><tspan fill="#59636e"> base = &quot;Valencia, ES&quot;</tspan></text>
-<text x="580" y="151" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#6d28d9">  val</tspan><tspan fill="#59636e"> retos = true</tspan></text>
+<text x="580" y="151" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#6d28d9">  val</tspan><tspan fill="#59636e"> stack = &quot;Kotlin&quot;</tspan></text>
 <text x="580" y="180" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="16" xml:space="preserve"><tspan fill="#6d28d9">}</tspan><tspan fill="#59636e"> </tspan></text>
 </svg>

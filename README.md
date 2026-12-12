@@ -10,9 +10,12 @@
 
 ## 👋 Sobre mí
 
-¡Hola! Soy **Marcos Zahonero**, desarrollador backend con conocimientos en Kotlin, Java, C# y Python. Actualmente estoy aprendiendo React y JavaScript.
+¡Hola! Soy **Marcos**, desarrollador de software en **Laberit Sistemas**. Allí construyo una app Android con **Kotlin y Jetpack Compose**, de la interfaz a la lógica, y también he desarrollado aplicaciones y APIs REST en **C#**.
 
-Me apasiona la programación competitiva: tengo un repositorio de [AceptaElReto](https://github.com/Maek0s/AceptaElReto) ([mi perfil](https://aceptaelreto.com/user/profile.php?id=32749)) y suelo participar en concursos, incluso en [Codeforces](https://codeforces.com/).
+- 📱 **En el trabajo:** Android, servicios REST y SOAP, SQL y Scrum.
+- 🎓 **Formación:** Técnico Superior en DAM, con matrícula de honor.
+- 💡 **Por mi cuenta:** ahora con [SaveIdeas](https://github.com/Maek0s/SaveIdeas), un cuaderno de ideas para Android y Windows.
+- 🌱 **Aprendiendo:** React y JavaScript.
 
 ## 🛠️ Lenguajes y herramientas
 
@@ -33,7 +36,6 @@ Me apasiona la programación competitiva: tengo un repositorio de [AceptaElReto]
   <a href="https://github.com/Maek0s/TextCode"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/textcode-dark.svg"><img src="assets/textcode-light.svg" alt="Text&amp;Code: Mejora tu mecanografía con frases comunes y fragmentos de código reales. (JavaScript · React)" width="400"></picture></a>
   <a href="https://github.com/Maek0s/Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img src="assets/portfolio-light.svg" alt="Portfolio: Mis proyectos, formación académica y stack tecnológico. (HTML · CSS · JavaScript)" width="400"></picture></a>
   <a href="https://github.com/Maek0s/2DAM_DesarrolloInterfaces"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/interfaces-dark.svg"><img src="assets/interfaces-light.svg" alt="2DAM_DesarrolloInterfaces: Actividades y proyectos de interfaces gráficas del curso de 2DAM. (2DAM)" width="400"></picture></a>
-  <a href="https://github.com/Maek0s/AceptaElReto"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aceptaelreto-dark.svg"><img src="assets/aceptaelreto-light.svg" alt="AceptaElReto: Mis ejercicios de programación competitiva en AceptaElReto. (Java)" width="400"></picture></a>
   <a href="https://github.com/Maek0s/Proyectos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proyectos-dark.svg"><img src="assets/proyectos-light.svg" alt="Proyectos: Los proyectos que he creado por mi cuenta. (Java)" width="400"></picture></a>
 </p>
 
