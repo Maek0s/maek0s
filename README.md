@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/header-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Marcos Zahonero, desarrollador backend en Valencia" width="100%"></picture>
+  <picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/header-mobile-light.svg"><img src="assets/header-light.svg" alt="Marcos Zahonero, desarrollador backend en Valencia" width="100%"></picture>
 </p>
 
 <p align="center">
