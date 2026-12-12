@@ -15,7 +15,7 @@
 - 📱 **En el trabajo:** Android, servicios REST y SOAP, SQL y Scrum.
 - 🎓 **Formación:** Técnico Superior en DAM, con matrícula de honor.
 - 💡 **Por mi cuenta:** ahora con [SaveIdeas](https://github.com/Maek0s/SaveIdeas), un cuaderno de ideas para Android y Windows.
-- 🌱 **Aprendiendo:** React y JavaScript.
+- 🌱 **Aprendiendo:** React, JavaScript e IA aplicada al desarrollo de software.
 
 ## 🛠️ Lenguajes y herramientas
 
@@ -25,7 +25,7 @@
 | **Interfaz** | <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"> |
 | **Web** | <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3"> |
 | **Herramientas** | <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="Godot"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo"> |
-| **Aprendiendo** | <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"> |
+| **Aprendiendo** | <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/IA%20aplicada-6D28D9?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEwIDNRMTEgMTIgMjAgMTNRMTEgMTQgMTAgMjNROSAxNCAwIDEzUTkgMTIgMTAgM1pNMTkgMFExOS41MDAgNC41MDAgMjQgNVExOS41MDAgNS41MDAgMTkgMTBRMTguNTAwIDUuNTAwIDE0IDVRMTguNTAwIDQuNTAwIDE5IDBaIi8%2BPC9zdmc%2B&logoColor=white" alt="IA aplicada"> |
 
 ## 🌟 Repositorios destacados
 
