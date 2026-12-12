@@ -10,7 +10,7 @@
 
 ## 👋 Sobre mí
 
-¡Hola! Soy **Marcos**, desarrollador de software en **Laberit Sistemas**. Allí construyo una app Android con **Kotlin y Jetpack Compose**, de la interfaz a la lógica, y también he desarrollado aplicaciones y APIs REST en **C#**.
+¡Hola! Soy **Marcos**, desarrollador de software en **Laberit Sistemas**. Allí construyo aplicaciones Android con **Kotlin y Jetpack Compose**, de la interfaz a la lógica, y también he desarrollado software y APIs REST en **C#**.
 
 - 📱 **En el trabajo:** Android, servicios REST y SOAP, SQL y Scrum.
 - 🎓 **Formación:** Técnico Superior en DAM, con matrícula de honor.
